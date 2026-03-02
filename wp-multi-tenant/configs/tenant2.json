@@ -1,0 +1,22 @@
+{
+    "tenant_name": "Cyber Night",
+    "logo": "https://placehold.co/150x50/e91e63/ffffff?text=CyberNight",
+    "colors": {
+        "primary": "#e91e63",
+        "secondary": "#222222",
+        "text": "#eeeeee"
+    },
+    "typography": {
+        "font_family": "Courier New"
+    },
+    "layout": {
+        "header_style": "header-3",
+        "container_type": "boxed",
+        "sidebar_position": "none",
+        "border_radius": "0px"
+    },
+    "features": {
+        "blog_enable": true,
+        "dark_mode": true
+    }
+}

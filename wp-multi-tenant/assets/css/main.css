@@ -1,0 +1,15 @@
+:root { --p: #000; --s: #ccc; --t: #333; --r: 4px; --font: 'Arial'; }
+body { font-family: var(--font); margin: 0; transition: 0.3s; }
+.container-boxed { max-width: 1000px; margin: 0 auto; }
+.container-full-width { width: 100%; }
+.main-wrapper { display: flex; padding: 20px; }
+.sidebar-left { flex-direction: row-reverse; }
+.sidebar-right { flex-direction: row; }
+.content-area { flex: 3; padding: 20px; }
+.sidebar { flex: 1; background: #f4f4f4; padding: 20px; }
+.card { border: 2px solid var(--p); border-radius: var(--r); padding: 20px; }
+.btn { background: var(--p); color: #fff; border: none; padding: 10px 20px; border-radius: var(--r); }
+.header-1 { background: var(--s); display: flex; justify-content: space-between; padding: 20px; }
+.header-2 { background: var(--s); text-align: center; padding: 40px; }
+.header-3 { border-bottom: 3px solid var(--p); padding: 15px; display: flex; justify-content: space-between; }
+body.dark-mode { background: #1a1a1a; color: #fff; }

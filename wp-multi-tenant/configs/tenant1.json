@@ -1,0 +1,22 @@
+{
+  "tenant_name": "Tech Blue",
+  "logo": "https://placehold.co/150x50/0073aa/ffffff?text=TechBlue",
+  "colors": {
+    "primary": "#0073aa",
+    "secondary": "#e1f0f7",
+    "text": "#111111"
+  },
+  "typography": {
+    "font_family": "Verdana"
+  },
+  "layout": {
+    "header_style": "header-2",
+    "container_type": "full-width",
+    "sidebar_position": "left",
+    "border_radius": "25px"
+  },
+  "features": {
+    "blog_enable": false,
+    "dark_mode": false
+  }
+}

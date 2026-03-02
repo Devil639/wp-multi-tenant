@@ -1,0 +1,22 @@
+{
+    "tenant_name": "Global Multi-Tenant",
+    "logo": "https://placehold.co/150x50/4CAF50/ffffff?text=Global",
+    "colors": {
+        "primary": "#4CAF50",
+        "secondary": "#f4f4f4",
+        "text": "#333333"
+    },
+    "typography": {
+        "font_family": "Arial"
+    },
+    "layout": {
+        "header_style": "header-1",
+        "container_type": "boxed",
+        "sidebar_position": "right",
+        "border_radius": "4px"
+    },
+    "features": {
+        "blog_enable": true,
+        "dark_mode": false
+    }
+}
